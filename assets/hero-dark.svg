@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">light-code-review</title>
+  <desc id="desc">A dark technical banner for a stage-aware code review skill.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090B0E"/>
+      <stop offset="0.58" stop-color="#111419"/>
+      <stop offset="1" stop-color="#160B0D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E11D2E" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#E11D2E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="440" rx="24" fill="url(#bg)"/>
+  <rect width="1600" height="440" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1598" height="438" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <circle cx="1290" cy="210" r="210" fill="url(#glow)" filter="url(#blur)"/>
+  <path d="M0 373H1600" stroke="#E11D2E" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M0 373H194" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="2"/>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <g transform="translate(74 64)">
+      <rect width="42" height="42" rx="4" fill="#E11D2E"/>
+      <path d="M12 12H30V18H18V24H27V30H12Z" fill="#FFFFFF"/>
+      <path d="M22 20H30V38H24V26H22Z" fill="#FFFFFF" fill-opacity="0.78"/>
+    </g>
+    <text x="132" y="94" fill="#A9AFBA" font-size="19" font-weight="700" letter-spacing="5">CODEX SKILL / REVIEW SYSTEM</text>
+    <text x="74" y="202" fill="#F7F7F8" font-size="72" font-weight="800" letter-spacing="-2">light-code-review</text>
+    <text x="78" y="247" fill="#C7CBD2" font-size="23" font-weight="400">Stage-aware review. GitHub feedback reconciled. Evidence before action.</text>
+
+    <g transform="translate(78 307)">
+      <rect width="166" height="42" rx="21" fill="#E11D2E" fill-opacity="0.14" stroke="#E11D2E" stroke-opacity="0.62"/>
+      <text x="83" y="27" fill="#FF6B77" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1.5">STAGE REVIEW</text>
+    </g>
+    <g transform="translate(258 307)">
+      <rect width="160" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.15"/>
+      <text x="80" y="27" fill="#D7DAE0" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1.5">FULL REVIEW</text>
+    </g>
+    <g transform="translate(432 307)">
+      <rect width="244" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.15"/>
+      <text x="122" y="27" fill="#D7DAE0" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1.5">GITHUB FEEDBACK</text>
+    </g>
+  </g>
+
+  <g transform="translate(1270 210)" fill="none">
+    <circle r="138" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+    <circle r="101" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <circle r="62" stroke="#E11D2E" stroke-opacity="0.88" stroke-width="3"/>
+    <path d="M-160 0H-62M62 0H160M0 -160V-62M0 62V160" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2" stroke-dasharray="6 8"/>
+    <circle cx="0" cy="0" r="34" fill="#E11D2E" stroke="none"/>
+    <path d="M-12-8L2 0L-12 8" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-160" cy="0" r="5" fill="#E11D2E" stroke="none"/>
+    <circle cx="160" cy="0" r="5" fill="#FFFFFF" fill-opacity="0.58" stroke="none"/>
+    <circle cx="0" cy="-160" r="5" fill="#FFFFFF" fill-opacity="0.58" stroke="none"/>
+    <circle cx="0" cy="160" r="5" fill="#E11D2E" stroke="none"/>
+  </g>
+
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">
+    <rect x="1286" y="341" width="80" height="30" rx="4" fill="#111419" stroke="#E11D2E" stroke-opacity="0.60"/>
+    <text x="1326" y="361" fill="#FF6B77" text-anchor="middle">CONFIRM</text>
+    <rect x="1374" y="341" width="66" height="30" rx="4" fill="#111419" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="1407" y="361" fill="#C7CBD2" text-anchor="middle">FIX</text>
+    <rect x="1448" y="341" width="74" height="30" rx="4" fill="#111419" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="1485" y="361" fill="#C7CBD2" text-anchor="middle">VERIFY</text>
+  </g>
+</svg>
