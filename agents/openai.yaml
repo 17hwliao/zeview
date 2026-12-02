@@ -1,0 +1,6 @@
+interface:
+  display_name: "代码 Review · 阶段与全量"
+  short_description: "对账 GitHub Review 与本地发现，核对调用链、故障传播、持久化恢复和展示契约，修复后定向复核"
+  default_prompt: "使用 $light-code-review 审查本阶段改动；如有 GitHub Review 回传，先按当前 PR/head 对账并合并重复根因，再沿实际调用链选择风险卡，核实和修复已确认缺陷，保留证据与未覆盖项。"
+policy:
+  allow_implicit_invocation: true
