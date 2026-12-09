@@ -12,7 +12,7 @@ A stage-aware code review Skill for Codex that combines local evidence with
 GitHub Review feedback instead of producing a second, disconnected review.
 
 <p>
-  <img alt="Version 2.1.2" src="https://img.shields.io/badge/version-2.1.2-D11A21?style=flat-square&labelColor=111214">
+  <img alt="Version 2.3.0" src="https://img.shields.io/badge/version-2.3.0-D11A21?style=flat-square&labelColor=111214">
   <img alt="Codex Skill" src="https://img.shields.io/badge/Codex-Skill-D11A21?style=flat-square&labelColor=111214">
   <img alt="Review scopes" src="https://img.shields.io/badge/review-stage%20%2F%20full-55585E?style=flat-square">
   <img alt="GitHub Review feedback" src="https://img.shields.io/badge/GitHub%20Review-reconciled-55585E?style=flat-square">
@@ -110,8 +110,8 @@ git clone https://github.com/17hwliao/zeview.git "$HOME/.codex/skills/light-code
 ```
 
 The Skill works best with
-[`stage-pilot`](https://github.com/17hwliao/stage-pilot) installed alongside it.
-`stage-pilot` owns the shared review process and stage state. This repository
+[`zeleader`](https://github.com/17hwliao/zeleader) installed alongside it.
+`zeleader` owns the shared review process and stage state. This repository
 contains its own fallback workflow when that resource is unavailable.
 
 Then ask normally.
@@ -157,3 +157,19 @@ python -B -X utf8 \
 Maintained by [17hwliao](https://github.com/17hwliao)
 
 </div>
+
+## Multi-host installation
+
+Install this repository as `light-code-review` in `~/.codex/skills/` (Codex),
+`~/.gemini/config/skills/` (Antigravity), or `~/.claude/skills/` (Claude).
+Install `zeleader` alongside it so `../zeleader/references/review.md` resolves.
+The GitHub repository is being renamed from `stage-pilot` to `zeleader`;
+until that rename is completed, use the existing repository URL and name the local folder `zeleader`.
+No hooks or host settings are modified by copying these resources.
+
+| Path | Purpose |
+| --- | --- |
+| [references/interaction-affordances.md](references/interaction-affordances.md) | Interaction affordances and visible feedback checks. |
+| [scripts/validate.ps1](scripts/validate.ps1) | Offline structure, version, privacy and link validation. |
+
+License: GPL-3.0-only; see [LICENSE](LICENSE).

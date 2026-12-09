@@ -10,10 +10,10 @@
 
 来源定位：
 
-- 旧证据目录：`C:/Users/17hwliao/Documents/Codex/2026-10-16/lecpunch-platform-review-20261016/outputs/lecpunch-local-dev`。
+- 旧证据目录：`<local-evidence-dir>`。
 - 原始：`coderabbit-review-12-original.json`，提交 a0bec3d；`coderabbit-review-12-second.json`，提交 f2ecd22。
 - 修复：`PR12-REVIEW-FOLLOWUP-20261027.md`、`FINAL-REVIEW-20261027.md`、`POINTS-AUDIT-FALLBACK-REVIEW-20261028.md`、`CODERABBIT-COHORT-INVENTORY-RECHECK-20261028.md`。
-- PR13 两条原文：本机 `.codex/attachments/7959676d-e768-42f4-b5c2-10634c2ebd53/Pasted text.txt`；后一次 d6632dc5-b438-48ae-9593-e848f7b89e6b 为同条目重复快照。
+- PR13 两条原文：本机 `<local-attachment-snapshot>`；后一次 d6632dc5-b438-48ae-9593-e848f7b89e6b 为同条目重复快照。
 - PR14 的用户提供审查结果无 actionable，另有 docstring 覆盖率警告及沙箱 ESLint 跳过，不新增业务缺陷条目。
 
 这些绝对路径只用于本机溯源，不要求其他机器拥有它们；风险卡的执行不依赖这些资料。缺失不能写成已经再次核验。
