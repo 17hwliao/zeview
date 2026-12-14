@@ -172,4 +172,4 @@ No hooks or host settings are modified by copying these resources.
 | [references/interaction-affordances.md](references/interaction-affordances.md) | Interaction affordances and visible feedback checks. |
 | [scripts/validate.ps1](scripts/validate.ps1) | Offline structure, version, privacy and link validation. |
 
-License: GPL-3.0-only; see [LICENSE](LICENSE).
+Licensed under the [Apache License 2.0](LICENSE) (Apache-2.0).
